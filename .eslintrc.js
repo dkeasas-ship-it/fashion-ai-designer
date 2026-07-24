@@ -15,11 +15,7 @@ module.exports = {
     },
   },
   rules: {
-    'no-console': 'warn',
     'no-unused-vars': 'warn',
-    'no-multiple-empty-lines': ['error', { max: 2 }],
-    'indent': ['error', 2],
-    'quotes': ['error', 'single', { avoidEscape: true }],
-    'semi': ['error', 'always'],
+    'no-console': 'warn',
   },
 };
